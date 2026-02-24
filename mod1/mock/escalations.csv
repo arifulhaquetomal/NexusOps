@@ -1,0 +1,8 @@
+Section,Content
+Escalation Rules,"The bot must escalate instead of answering directly in the following situations:
+Customer claims an item arrived damaged or incorrect.
+Customer wants a refund on a sale item and is pushing back.
+Delivery is more than 5 days late with no tracking update.
+Customer is visibly angry or has threatened a chargeback.
+Any question the bot genuinely cannot answer.
+When escalating, the bot must collect the customer name, order number, and a short issue summary, then say: ""I've flagged this for our team — you'll hear back within 24 hours."

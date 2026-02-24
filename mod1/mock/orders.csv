@@ -1,0 +1,11 @@
+order_id,customer_name,email,sku,product_name,size,price,payment_method,order_date,status,tracking_number,notes
+LUM-1001,Sophie Clarke,sophie.clarke@email.com,LS-001-S,Oversized Linen Blazer,S,89.00,Visa,2025-02-14,Delivered,RMG4421938UK,
+LUM-1002,Amara Osei,amara.osei@email.com,LS-002-XS,Ribbed Knit Midi Dress,XS,65.00,Klarna,2025-02-15,In Transit,RMG5530127UK,Klarna instalment 1 of 3 paid
+LUM-1003,Priya Nair,priya.nair@email.com,LS-010-S,Draped Wrap Dress,S,78.00,PayPal,2025-02-13,Delivered,RMG3312045UK,
+LUM-1004,Elena Rossi,elena.rossi@email.com,LS-011-M,Double-Breasted Wool Coat,M,165.00,Amex,2025-02-10,Delivered,RMG2201983UK,EU customer - Paris
+LUM-1005,Chloe Bennett,chloe.bennett@email.com,LS-003-8,Wide Leg Tailored Trousers,8,72.00,Apple Pay,2025-02-16,Processing,,Order placed after 1pm - ships next day
+LUM-1006,Fatima Al-Hassan,fatima.alhassan@email.com,LS-005,Structured Shoulder Bag,One Size,110.00,Visa,2025-02-12,Delivered,RMG1198472UK,
+LUM-1007,Niamh Walsh,niamh.walsh@email.com,LS-006-M,Cropped Merino Wool Jumper,M,95.00,Klarna,2025-02-17,Processing,,Klarna instalment plan active - not yet dispatched
+LUM-1008,Rachel Stone,rachel.stone@email.com,LS-020-M,Structured Mini Dress,M,85.00,Mastercard,2025-02-11,Delivered,RMG0087341UK,Sale item - exchange only
+LUM-1009,Ingrid Larsen,ingrid.larsen@email.com,LS-014-38,Minimalist Leather Ankle Boots,38,140.00,PayPal,2025-02-09,Delivered,RMG9923410UK,EU customer - Copenhagen
+LUM-1010,Jade Thompson,jade.thompson@email.com,LS-004-S,Slip Satin Camisole,S,38.00,Visa,2025-02-18,Processing,,New order - tracking not yet sent
